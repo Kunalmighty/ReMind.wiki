@@ -37,4 +37,20 @@ Ensure that the communication between the patient device and caregiver device is
 UI sketches: 
 https://drive.google.com/file/d/11rpqsVy3Je3kfoGqENcygci0rbavT1oY/view?usp=sharing
 
+Explanation of UI sketches: 
+
+a) Patient-side device (prescription AR glasses) 
+The AR glasses UI will be divided vertically into 3 parts - looking at the UI from the patient's 
+perspective, 
+
+
+
+
+
+
+
+
+
+
+
 
