@@ -35,4 +35,6 @@ Make sure that the facial recognition is on point.
 Ensure that the communication between the patient device and caregiver device is faultless.
 
 UI sketches: 
+https://drive.google.com/file/d/11rpqsVy3Je3kfoGqENcygci0rbavT1oY/view?usp=sharing
+
 
