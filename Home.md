@@ -57,11 +57,11 @@ The Android phone app UI will only be used by the caregiver, to feed information
 
 3a) The **Manage Faces → Add Face** page is where the caregiver can add a face to the system using the 	phone’s camera. Once the Kairos face recognition algorithm has successfully saved all the 	needed facial structural information, the status symbol will turn green on the right hand side. On 	the left hand side, there is a flash status symbol, which upon tapping will turn the camera flash 	on and off. Below the camera UI, there are text-boxes for the caregiver to enter information 	about the face being registered, such as their name and relationship to the patient, and also image or video files associated with this face that can be displayed on the glasses for the patient to help recognize the face. 
 
-3b) The **Manage Faces → Modify Face **page shows a list of already registered faces. Upon tapping on any of 	these, the next page will be exactly the same as the Add Face page above, and the user can edit any of the pre – existing information in the image space and the textboxes. 
+3b) The **Manage Faces → Modify Face** page shows a list of already registered faces. Upon tapping on any of 	these, the next page will be exactly the same as the Add Face page above, and the user can edit any of the pre – existing information in the image space and the textboxes. 
 
 3c) The **Manage Faces → Delete Face** page also shows a list of already registered faces. Upon tapping any of these, the registered face will be deleted from the system, but only after a confirmation popup. 
 
-4) The Manage Calendar page has a list of 3 options, which are all self – explanatory. The events that will be added, deleted and modified will be the events that the patient will be notified of on their glasses when the time comes. They will serve as reminders for the patient to remember what they are supposed to do. 
+4) The **Manage Calendar** page has a list of 3 options, which are all self – explanatory. The events that will be added, deleted and modified will be the events that the patient will be notified of on their glasses when the time comes. They will serve as reminders for the patient to remember what they are supposed to do. 
 
 5) The **Manage Photostream** page is where the caregiver can view the list of pictures added to the system. Each of these pictures is associated with at least 1 face. On this screen, the caregiver can add more image or video files, and associate each with pre – existing faces from the database of faces in the system (on page 5b). Also on page 5b, the user can do basic edits on the picture selected, such as applying a Black and White filter, or crop the image to better suit the display on the glasses. 
 
